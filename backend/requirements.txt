@@ -10,3 +10,5 @@ python-dotenv
 sqlalchemy
 bcrypt
 python-jose[cryptography]
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
