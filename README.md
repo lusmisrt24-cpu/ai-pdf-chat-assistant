@@ -22,3 +22,11 @@ cd backend, then activate venv, then pip install -r requirements.txt, then uvico
 
 Frontend:
 cd frontend, then npm install, then npm run dev
+
+---
+
+## Copyright
+
+Copyright © 2026 Lusi Mishra. All rights reserved.
+
+This project is published for portfolio and educational viewing purposes only. No permission is granted to copy, redistribute, modify, or commercially use this project's source code without prior written permission from the author.
